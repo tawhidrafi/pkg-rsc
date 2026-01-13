@@ -1,0 +1,53 @@
+//
+let notification = document.querySelector(".notifications"),
+  success = document.querySelector(".success"),
+  error = document.querySelector(".error"),
+  warning = document.querySelector(".warning"),
+  info = document.querySelector(".info");
+//
+function createToast(type, icon, title, text) {
+  let newToast = document.createElement("div");
+  newToast.innerHTML = `
+        <div class="toast ${type}">
+            <i class="${icon}"></i>
+            <div class="content">
+                <div class="title">${title}</div>
+                <span>${text}</span>
+            </div>
+            <i class="fa-solid fa-xmark" onclick="(this.parentElement).remove()"></i>
+        </div>`;
+  notification.appendChild(newToast);
+  newToast.timeOut = setTimeout(() => newToast.remove(), 3000);
+}
+//
+success.onclick = function () {
+  let type = "successToast";
+  let icon = "fa-solid fa-circle-check";
+  let title = "Success";
+  let text = "This is a success toast.";
+  createToast(type, icon, title, text);
+};
+//
+error.onclick = function () {
+  let type = "errorToast";
+  let icon = "fa-solid fa-circle-exclamation";
+  let title = "Error";
+  let text = "This is a error toast.";
+  createToast(type, icon, title, text);
+};
+//
+warning.onclick = function () {
+  let type = "warningToast";
+  let icon = "fa-solid fa-triangle-exclamation";
+  let title = "Warning";
+  let text = "This is a warning toast.";
+  createToast(type, icon, title, text);
+};
+//
+info.onclick = function () {
+  let type = "infoToast";
+  let icon = "fa-solid fa-circle-info";
+  let title = "Info";
+  let text = "This is a info toast.";
+  createToast(type, icon, title, text);
+};

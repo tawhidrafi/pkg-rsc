@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: gray;
+}
+
+/*=============== LAYOUT ===============*/
+.fup-container {
+    height: 200px;
+    width: 200px;
+    text-align: center;
+}
+.fup-container .fup-wrapper {
+    height: 100%;
+    background: #FFF;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*=============== IMAGE PART ===============*/
+.fup-container .fup-wrapper .fup-image {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+.fup-container .fup-wrapper .fup-image img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    display: none;
+}
+.image-show {
+    display: block !important;
+}
+/*=============== STATIC ICONS ===============*/
+.fup-container .fup-content .fup-upload-icon i {
+    font-size: 50px;
+    color: #1B8084;
+}
+.fup-container .fup-content .fup-text {
+    margin-top: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #1B8084;
+}
+/*=============== CANCEL BUTTON ===============*/
+#fup-cancel {
+    background: #1B8084;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #FFF;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    line-height: 0;
+    display: none;
+}
+.cancel__button-show {
+    display: block !important;
+}
+/*=============== FILE NAME ===============*/
+#fup-file-name {
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #FFF;
+    background: #1B8084;
+    line-height: 1;
+    padding: 10px 0;
+    position: absolute;
+    bottom: 0;
+}
+/*=============== CUSTOM BUTTON ===============*/
+#fup-custom-btn {
+    width: 65%;
+    border-radius: 25px;
+    color: #FFF;
+    background: #1B8084;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-top: 25px;
+    outline: 0;
+    border: 0;
+    padding: 8px 0;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Blank Title</title>
+        <!-- === CSS STYLE === -->
+        <link rel="stylesheet" href="assets/css/style.css">
+		<!-- === FONT AWESOME CDN === -->
+		<script src="https://kit.fontawesome.com/15379409d8.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <!-- FILE UPLOAD PREVIEW FUP -->
+        <div class="fup-container">
+            <div class="fup-wrapper">
+                <!---------------- IMAGE PART --------------->
+                <div class="fup-image">
+                    <img src="">
+                </div>
+                <!---------------- STATIC ICON --------------->
+                <div class="fup-content">
+                    <div class="fup-upload-icon">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <div class="fup-text">
+                        Browse For Files
+                    </div>
+                </div>
+                <!---------------- CANCEL BUTTON --------------->
+                <div class="fup-cancel-icon" id="fup-cancel">
+                    <i class="fas fa-times"></i>
+                </div>
+                <!---------------- FILE NAME --------------->
+                <div class="fup-file__name" id="fup-file-name">
+                    File Name Here
+                </div>
+            </div>
+            <!---------------- DEFAULT INPUT --------------->
+            <input type="file" hidden name="" id="fup-upload" accept="image/*">
+            <!---------------- CUSTOM BUTTON --------------->
+            <button id="fup-custom-btn">Choose A File</button>
+        </div>
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
